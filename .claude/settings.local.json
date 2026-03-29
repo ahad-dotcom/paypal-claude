@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(apt-get install:*)",
+      "Bash(curl -s -S -T \"install.php\" \"ftp://66.45.231.205/public_html/paypal/install.php\" --user \"admin_ahad:ug8CO4@kub^1%!N4\")",
+      "Bash(git --version)"
+    ]
+  }
+}
